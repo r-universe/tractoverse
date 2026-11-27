@@ -8,3 +8,6 @@
 [submodule "midi"]
 	path = midi
 	url = https://github.com/tractoverse/midi
+[submodule "riot"]
+	path = riot
+	url = https://github.com/tractoverse/riot
