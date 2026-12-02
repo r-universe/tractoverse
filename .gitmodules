@@ -11,3 +11,7 @@
 [submodule "riot"]
 	path = riot
 	url = https://github.com/tractoverse/riot
+[submodule "rvtk"]
+	path = rvtk
+	url = https://github.com/astamm/rvtk
+	registered = false
