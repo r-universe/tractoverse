@@ -11,3 +11,6 @@
 [submodule "riot"]
 	path = riot
 	url = https://github.com/tractoverse/riot
+[submodule "rtists"]
+	path = rtists
+	url = https://github.com/tractoverse/rtists
